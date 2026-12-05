@@ -761,18 +761,18 @@ button.cal-cell.done:hover{ background:var(--acc-deep); }
 // Dane planu treningowego — Maks
 window.PLAN = {
   "client": {
-    "name": "Upper/Lower, Upper/Lower",
+    "name": "Góra / Dół / Full body",
     "goal": "Budowa masy mięśniowej i nauka techniki nóg",
     "goalShort": "Masa + technika nóg",
     "level": "Średniozaawansowany",
     "levelShort": "Średniozaawansowany",
     "weight": "75 kg · 183 cm",
     "duration": "4 tygodnie",
-    "frequency": "4× / tydz.",
-    "trainingDays": "4× / tydz.",
-    "planTitle": "Góra / Dół",
-    "planSubtitle": "Góra A / Dół A / Góra B / Dół B",
-    "vol": "blok 01 / 2026"
+    "frequency": "3× / tydz.",
+    "trainingDays": "3× / tydz.",
+    "planTitle": "Góra / Dół / Full body",
+    "planSubtitle": "Góra / Dół / FBW",
+    "vol": "blok 02 / 2026"
   },
   "tempoLegend": {
     "title": "Co to jest RIR?",
@@ -809,23 +809,19 @@ window.PLAN = {
       "n": 1,
       "day": "D1",
       "dayFull": "Dzień 1",
-      "focus": "Góra A — klatka i plecy, akcent na siłę",
-      "duration": "75–90 min",
+      "focus": "Góra — klatka, plecy, barki, ręce",
+      "duration": "ok. 60 min",
       "warmup": {
-        "time": "10 min",
-        "description": "5 minut lekkiego cardio, mobilizacja barków i łopatek, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego).",
+        "time": "7–8 min",
+        "description": "3–4 minuty lekkiego cardio, mobilizacja barków i łopatek, potem 2–3 serie rozgrzewkowe wyciskania (ok. 40%, 60%, 80% ciężaru roboczego).",
         "items": [
           {
             "name": "Orbitrek / wioślarz",
-            "spec": "5 min · lekko"
+            "spec": "3–4 min · lekko"
           },
           {
-            "name": "Krążenia ramion + przeprosty z gumą",
-            "spec": "2 × 15"
-          },
-          {
-            "name": "Face pull z gumą / lekki wyciąg",
-            "spec": "2 × 15"
+            "name": "Przeprosty z gumą + face pull z gumą",
+            "spec": "1 × 15 + 1 × 15"
           },
           {
             "name": "Serie rozgrzewkowe 1. ćwiczenia",
@@ -885,7 +881,7 @@ window.PLAN = {
           "dose": "3 × 8–12",
           "reps": "8–12",
           "rir": "3 / 2 / 2 / 1",
-          "rest": "2 min",
+          "rest": "90 s–2 min",
           "cue": "Pełny zakres ruchu, kontrola w dół 2–3 s."
         },
         {
@@ -930,8 +926,8 @@ window.PLAN = {
           "dose": "3 × 8–12",
           "reps": "8–12",
           "rir": "3 / 2 / 1 / 0–1",
-          "rest": "90 s",
-          "cue": "Łokcie przy tułowiu, bez bujania."
+          "rest": "0 s → superseria",
+          "cue": "SUPERSERIA z prostowaniem ramion: od razu przechodzisz do następnego ćwiczenia, przerwa dopiero po parze. Łokcie przy tułowiu."
         },
         {
           "name": "Prostowanie ramion na wyciągu (linka)",
@@ -944,8 +940,8 @@ window.PLAN = {
           "dose": "3 × 10–15",
           "reps": "10–15",
           "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Łokcie nieruchome przy tułowiu."
+          "rest": "90 s po parze",
+          "cue": "Druga część superserii. Łokcie nieruchome, pełny wyprost w dole."
         }
       ]
     },
@@ -953,15 +949,15 @@ window.PLAN = {
       "n": 2,
       "day": "D2",
       "dayFull": "Dzień 2",
-      "focus": "Dół A — przysiad i tył uda",
-      "duration": "70–80 min",
+      "focus": "Dół — przysiad, tył uda, łydki, brzuch",
+      "duration": "ok. 60 min",
       "warmup": {
-        "time": "10 min",
-        "description": "5 minut lekkiego cardio, mobilizacja bioder i kostek, przysiady z własną masą, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego).",
+        "time": "7–8 min",
+        "description": "3–4 minuty lekkiego cardio, mobilizacja bioder i kostek, przysiady z własną masą, potem 2–3 serie rozgrzewkowe przysiadu (ok. 40%, 60%, 80% ciężaru roboczego).",
         "items": [
           {
             "name": "Rowerek / orbitrek",
-            "spec": "5 min · lekko"
+            "spec": "3–4 min · lekko"
           },
           {
             "name": "Krążenia bioder + mobilizacja kostek",
@@ -969,7 +965,7 @@ window.PLAN = {
           },
           {
             "name": "Przysiad z własną masą",
-            "spec": "2 × 10"
+            "spec": "1 × 10"
           },
           {
             "name": "Serie rozgrzewkowe 1. ćwiczenia",
@@ -997,7 +993,7 @@ window.PLAN = {
           "dose": "3–4 × 6–8",
           "reps": "6–8",
           "rir": "3 / 2 / 2 / 1",
-          "rest": "3 min",
+          "rest": "2–3 min",
           "cue": "Technika przed ciężarem, głębokość minimum do równoległej."
         },
         {
@@ -1013,7 +1009,7 @@ window.PLAN = {
           "dose": "3 × 8–10",
           "reps": "8–10",
           "rir": "3 / 2 / 2 / 1",
-          "rest": "2–3 min",
+          "rest": "2 min",
           "cue": "Plecy neutralne, biodra w tył, sztanga blisko ud."
         },
         {
@@ -1028,7 +1024,7 @@ window.PLAN = {
           "dose": "3 × 10–12",
           "reps": "10–12",
           "rir": "3 / 2 / 2 / 1",
-          "rest": "2 min",
+          "rest": "90 s–2 min",
           "cue": "Pełny zakres bez odrywania miednicy od oparcia."
         },
         {
@@ -1042,7 +1038,7 @@ window.PLAN = {
           "dose": "3 × 10–12",
           "reps": "10–12",
           "rir": "3 / 2 / 1 / 0–1",
-          "rest": "90 s",
+          "rest": "60–90 s",
           "cue": "Kontrola w fazie opuszczania."
         },
         {
@@ -1051,13 +1047,13 @@ window.PLAN = {
           "groups": [
             "Łydki"
           ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 10–15",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "3 × 10–15",
           "reps": "10–15",
           "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Pauza 1 s w dole i w górze."
+          "rest": "0 s → superseria",
+          "cue": "SUPERSERIA z dead bugiem: od razu przechodzisz do następnego ćwiczenia. Pełne rozciągnięcie w dole, pauza 1 s."
         },
         {
           "name": "Dead bug",
@@ -1071,8 +1067,8 @@ window.PLAN = {
           "dose": "3 × 8–10",
           "reps": "8–10 / str.",
           "rir": "—",
-          "rest": "60 s",
-          "cue": "Odcinek lędźwiowy przyklejony do podłogi przez całą serię."
+          "rest": "60 s po parze",
+          "cue": "Druga część superserii. Odcinek lędźwiowy przyklejony do podłogi przez całą serię."
         }
       ]
     },
@@ -1080,23 +1076,19 @@ window.PLAN = {
       "n": 3,
       "day": "D3",
       "dayFull": "Dzień 3",
-      "focus": "Góra B — barki, plecy, ręce",
-      "duration": "80–95 min",
+      "focus": "Full body — barki, plecy, nogi jednonóż, ręce",
+      "duration": "ok. 60 min",
       "warmup": {
-        "time": "10 min",
-        "description": "5 minut lekkiego cardio, mobilizacja barków i łopatek, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego).",
+        "time": "7–8 min",
+        "description": "3–4 minuty lekkiego cardio, mobilizacja barków i bioder, potem 2–3 serie rozgrzewkowe wyciskania nad głowę (ok. 40%, 60%, 80% ciężaru roboczego).",
         "items": [
           {
             "name": "Orbitrek / wioślarz",
-            "spec": "5 min · lekko"
+            "spec": "3–4 min · lekko"
           },
           {
-            "name": "Krążenia ramion + przeprosty z gumą",
-            "spec": "2 × 15"
-          },
-          {
-            "name": "Face pull z gumą / lekki wyciąg",
-            "spec": "2 × 15"
+            "name": "Przeprosty z gumą + krążenia bioder",
+            "spec": "1 × 15 + 10 / stronę"
           },
           {
             "name": "Serie rozgrzewkowe 1. ćwiczenia",
@@ -1106,9 +1098,9 @@ window.PLAN = {
         "warn": "PLECY: przy bólu środka pleców przerwij ćwiczenie — nie dociskaj na siłę."
       },
       "cooldown": [
-        "Rozciąganie klatki przy ścianie — 30 sek / stronę",
         "Zwis na drążku — 2 × 20–30 sek",
-        "Rozciąganie tricepsa nad głową — 30 sek / rękę"
+        "Rozciąganie zginaczy bioder w klęku — 30 sek / nogę",
+        "Rozciąganie klatki przy ścianie — 30 sek / stronę"
       ],
       "exercises": [
         {
@@ -1126,6 +1118,21 @@ window.PLAN = {
           "rir": "3 / 2 / 2 / 1",
           "rest": "2 min",
           "cue": "Oparcie ustawione prawie pionowo."
+        },
+        {
+          "name": "Przysiad bułgarski z hantlami",
+          "en": "Dumbbell Bulgarian Split Squat",
+          "groups": [
+            "Czworogłowe uda",
+            "Pośladki"
+          ],
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "3 × 8–10",
+          "reps": "8–10 / nogę",
+          "rir": "3 / 2 / 2 / 1",
+          "rest": "60 s między nogami",
+          "cue": "Zaczynaj od słabszej nogi."
         },
         {
           "name": "Podciąganie nachwytem",
@@ -1155,163 +1162,8 @@ window.PLAN = {
           "dose": "3 × 10–12",
           "reps": "10–12",
           "rir": "3 / 2 / 2 / 1",
-          "rest": "2 min",
+          "rest": "90 s",
           "cue": "Łokcie ok. 45° od tułowia."
-        },
-        {
-          "name": "Wiosłowanie na wyciągu dolnym siedząc (wąski uchwyt)",
-          "en": "Seated Cable Row",
-          "groups": [
-            "Środek pleców",
-            "Najszerszy grzbietu",
-            "Tylny akton barków"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–12",
-          "reps": "10–12",
-          "rir": "3 / 2 / 1 / 0–1",
-          "rest": "90 s",
-          "cue": "Ściągaj łopatki, tułów nieruchomy."
-        },
-        {
-          "name": "Face pull na wyciągu (linka)",
-          "en": "Cable Face Pull",
-          "groups": [
-            "Tylny akton barków",
-            "Środek pleców",
-            "Rotatory barku"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 12–15",
-          "reps": "12–15",
-          "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Linka do czoła, łokcie wysoko — ćwiczenie pod środek pleców."
-        },
-        {
-          "name": "Wznosy bokiem na wyciągu jednorącz",
-          "en": "Single-Arm Cable Lateral Raise",
-          "groups": [
-            "Boczny akton barków"
-          ],
-          "sets": 3,
-          "setsTxt": "2 / 3 / 3 / 3",
-          "dose": "2–3 × 12–15",
-          "reps": "12–15",
-          "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Stała kontrola, bez szarpania."
-        },
-        {
-          "name": "Uginanie hantli na ławce skośnej",
-          "en": "Incline Dumbbell Curl",
-          "groups": [
-            "Biceps (głowa długa)"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–12",
-          "reps": "10–12",
-          "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60–90 s",
-          "cue": "Ramiona za tułowiem, pełne rozciągnięcie w dole."
-        },
-        {
-          "name": "Prostowanie ramion nad głową (linka)",
-          "en": "Overhead Cable Triceps Extension",
-          "groups": [
-            "Triceps (głowa długa)"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–15",
-          "reps": "10–15",
-          "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Pełne rozciągnięcie w dole."
-        }
-      ]
-    },
-    {
-      "n": 4,
-      "day": "D4",
-      "dayFull": "Dzień 4",
-      "focus": "Dół B — pośladki, czwórki, brzuch",
-      "duration": "65–75 min",
-      "warmup": {
-        "time": "10 min",
-        "description": "5 minut lekkiego cardio, mobilizacja bioder i kostek, przysiady z własną masą, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego).",
-        "items": [
-          {
-            "name": "Rowerek / orbitrek",
-            "spec": "5 min · lekko"
-          },
-          {
-            "name": "Krążenia bioder + mobilizacja kostek",
-            "spec": "10 / stronę"
-          },
-          {
-            "name": "Przysiad z własną masą",
-            "spec": "2 × 10"
-          },
-          {
-            "name": "Serie rozgrzewkowe 1. ćwiczenia",
-            "spec": "40% · 60% · 80%"
-          }
-        ],
-        "warn": "NOGI: technika przed ciężarem. Przysiad i RDL nigdy do upadku — minimum RIR 1."
-      },
-      "cooldown": [
-        "Rozciąganie zginaczy bioder w klęku — 30 sek / nogę",
-        "Rozciąganie tyłu uda leżąc — 30 sek / nogę",
-        "Rozciąganie łydek przy ścianie — 30 sek / nogę"
-      ],
-      "exercises": [
-        {
-          "name": "Hip thrust ze sztangą",
-          "en": "Barbell Hip Thrust",
-          "groups": [
-            "Pośladki",
-            "Dwugłowe uda"
-          ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 8–10",
-          "reps": "8–10",
-          "rir": "3 / 2 / 2 / 1",
-          "rest": "2 min",
-          "cue": "Pauza 1 s w górze, broda przy klatce."
-        },
-        {
-          "name": "Przysiad bułgarski z hantlami",
-          "en": "Dumbbell Bulgarian Split Squat",
-          "groups": [
-            "Czworogłowe uda",
-            "Pośladki"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 8–10",
-          "reps": "8–10 / nogę",
-          "rir": "3 / 2 / 2 / 1",
-          "rest": "90 s",
-          "cue": "Zaczynaj od słabszej nogi."
-        },
-        {
-          "name": "Prostowanie nóg na maszynie",
-          "en": "Leg Extension",
-          "groups": [
-            "Czworogłowe uda"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 12–15",
-          "reps": "12–15",
-          "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Pauza 1 s w górze."
         },
         {
           "name": "Uginanie nóg siedząc na maszynie",
@@ -1328,33 +1180,34 @@ window.PLAN = {
           "cue": "Pełny zakres ruchu."
         },
         {
-          "name": "Wspięcia na palce siedząc",
-          "en": "Seated Calf Raise",
+          "name": "Face pull na wyciągu (linka)",
+          "en": "Cable Face Pull",
           "groups": [
-            "Łydki (płaszczkowaty)"
+            "Tylny akton barków",
+            "Środek pleców",
+            "Rotatory barku"
           ],
           "sets": 3,
           "setsTxt": "3 / 3 / 3 / 3",
           "dose": "3 × 12–15",
           "reps": "12–15",
           "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Wolno, pełny zakres."
+          "rest": "0 s → superseria",
+          "cue": "SUPERSERIA z uginaniem hantli: od razu przechodzisz do następnego ćwiczenia. Ciągnij do czoła, łokcie wysoko."
         },
         {
-          "name": "Unoszenie nóg w zwisie",
-          "en": "Hanging Leg Raise",
+          "name": "Uginanie hantli na ławce skośnej",
+          "en": "Incline Dumbbell Curl",
           "groups": [
-            "Prosty brzucha",
-            "Zginacze bioder"
+            "Biceps (głowa długa)"
           ],
           "sets": 3,
           "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–15",
-          "reps": "10–15",
+          "dose": "3 × 10–12",
+          "reps": "10–12",
           "rir": "3 / 2 / 1 / 0–1",
-          "rest": "60 s",
-          "cue": "Bez bujania, miednica podwija się do góry."
+          "rest": "60–90 s po parze",
+          "cue": "Druga część superserii. Pełny wyprost w dole, bez bujania."
         }
       ]
     }
@@ -1398,15 +1251,20 @@ window.PLAN = {
       {
         "n": 4,
         "title": "Rozgrzewka",
-        "body": "5 min cardio, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego)."
+        "body": "3–4 min cardio, krótka mobilizacja, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego). Razem 7–8 minut."
       },
       {
         "n": 5,
         "title": "Kolejność dni",
-        "body": "Dni wybierasz sam. Zasada: nie rób dwóch takich samych treningów dzień po dniu. Przy tylko 3 treningach w tygodniu rotuj dni 1–4 po kolei."
+        "body": "Trenuj po kolei: Góra → Dół → Full body, 3 razy w tygodniu. Dni wybierasz sam. Między treningami najlepiej 1 dzień wolnego, maksymalnie 2 treningi dzień po dniu."
       },
       {
         "n": 6,
+        "title": "Godzina na trening",
+        "body": "Przerwy mierz na zegarku. Pary oznaczone jako superseria robisz jedno po drugim bez przerwy, odpoczywasz dopiero po parze. Tak cały trening z rozgrzewką mieści się w 60 minutach."
+      },
+      {
+        "n": 7,
         "title": "Zapisuj wyniki",
         "body": "Ciężary i powtórzenia wpisuj po każdym treningu — od tego zależy, kiedy dokładasz ciężar."
       }
@@ -1455,14 +1313,14 @@ window.PLAN = {
         "n": ""
       },
       {
-        "k": "Hip thrust",
-        "v": "60 kg × 8–10",
-        "n": ""
+        "k": "Przysiad bułgarski",
+        "v": "2 × 10–14 kg × 8–10",
+        "n": "na każdą nogę"
       },
       {
         "k": "Pozostałe",
-        "v": "dobierz w 1. serii",
-        "n": "tak, żeby wyszedł zadany RIR"
+        "v": "ciężary z bloku 1",
+        "n": "jeśli już robisz więcej niż powyżej, zacznij od swoich ciężarów"
       }
     ],
     "recovery": [
@@ -1473,7 +1331,7 @@ window.PLAN = {
       },
       {
         "k": "Dni wolne",
-        "v": "Minimum 2 w tygodniu. Spacer lub lekkie cardio są OK.",
+        "v": "4 w tygodniu. Spacer lub lekkie cardio są OK.",
         "icon": "◐"
       },
       {
@@ -1493,8 +1351,7 @@ window.PLAN = {
 
 <script>
 // ============================================================================
-// AUTOMATYCZNY ROZPIS TRENINGÓW — co 2 dni, rotacja 1 → 2 → 3 → 4 → 1…
-// przez cały czas trwania planu (8 tygodni = 56 dni).
+// ROZPIS TRENINGÓW — rotacja 1 → 2 → 3 → 1… (Góra → Dół → Full body), 3× w tygodniu.
 // Aby przesunąć cały rozpis, zmień wyłącznie datę startu poniżej (YYYY-MM-DD).
 // Ręczny wybór treningu w kalendarzu zawsze ma pierwszeństwo przed rozpisem.
 // ============================================================================
