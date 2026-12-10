@@ -617,7 +617,7 @@ button.cal-cell.done:hover{ background:var(--acc-deep); }
 .log-acc .acc-pad{ padding:2px 12px 14px; }
 .log-grid{ display:grid; gap:6px; }
 .log-headrow, .log-row{
-  display:grid; grid-template-columns:58px 1fr 1fr 22px; gap:8px; align-items:center;
+  display:grid; grid-template-columns:76px 1fr 1fr 22px; gap:8px; align-items:center;
 }
 .log-headrow span{
   font-size:11px; font-weight:800; letter-spacing:.05em; text-transform:uppercase;
@@ -625,6 +625,7 @@ button.cal-cell.done:hover{ background:var(--acc-deep); }
 }
 .log-headrow span:first-child{ text-align:left; padding-left:2px; }
 .log-lab{ font-size:12.5px; font-weight:700; color:var(--ink-2); font-variant-numeric:tabular-nums; }
+.log-lab small{ display:block; font-size:11px; font-weight:800; color:var(--acc); margin-top:2px; line-height:1.2; }
 .log-in{
   width:100%; min-height:44px; text-align:center;
   background:var(--card); border:1px solid var(--line-2); border-radius:var(--r-s);
@@ -760,6 +761,7 @@ button.cal-cell.done:hover{ background:var(--acc-deep); }
 <script>
 // Dane planu treningowego — Maks
 window.PLAN = {
+  "setLoads": ["50%", "90–95%", "upadek"],
   "client": {
     "name": "Metoda 1×4 — 3 serie",
     "goal": "Budowa masy mięśniowej i nauka techniki nóg",
@@ -1749,7 +1751,7 @@ function exerciseHTML(x, i, logs, doneMap){
     if (c.r || c.k) filled++;
     const done = (c.r || c.k) ? ' done' : '';
     rows += '<div class="log-row' + done + '">'
-      + '<span class="log-lab">Seria ' + (s + 1) + '</span>'
+      + '<span class="log-lab">Seria ' + (s + 1) + ((x.setLoads || PLAN.setLoads || [])[s] ? '<small>' + esc((x.setLoads || PLAN.setLoads)[s]) + '</small>' : '') + '</span>'
       + '<input class="log-in" type="number" inputmode="numeric" min="0" max="999" placeholder="–" aria-label="Powtórzenia, seria ' + (s + 1) + '" data-ex="' + i + '" data-set="' + s + '" data-f="r" value="' + esc(c.r || '') + '">'
       + '<input class="log-in" type="number" inputmode="decimal" step="0.5" min="0" max="999" placeholder="–" aria-label="Ciężar w kilogramach, seria ' + (s + 1) + '" data-ex="' + i + '" data-set="' + s + '" data-f="k" value="' + esc(c.k || '') + '">'
       + '<span class="log-done"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="m2.5 7.5 3 3 6-6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
@@ -1766,7 +1768,7 @@ function exerciseHTML(x, i, logs, doneMap){
     + '<div class="log-grid">'
     + '<div class="log-headrow"><span>Seria</span><span>Powtórzenia</span><span>Ciężar (kg)</span><span></span></div>'
     + rows + '</div>'
-    + '<p class="log-target">Tydzień ' + state.week + ' · cel: ' + esc(x.setsTxt || x.sets) + ' serii × ' + esc(x.reps) + (x.rir && x.rir !== '—' ? ' · RIR ' + esc(x.rir) : '') + '</p>'
+    + '<p class="log-target">Tydzień ' + state.week + ' · cel: ' + ((x.setLoads || PLAN.setLoads) ? 'seria ' + x.sets + ' do upadku · ' + esc(x.reps) + ' powt. · +1 powt. co tydzień' : esc(x.setsTxt || x.sets) + ' serii × ' + esc(x.reps) + (x.rir && x.rir !== '—' ? ' · RIR ' + esc(x.rir) : '')) + '</p>'
     + '</div></div></div></div>';
   return '<article class="acc ex' + (isDone ? ' completed' : '') + '" id="ex-' + i + '">'
     + '<div class="ex-row">'
