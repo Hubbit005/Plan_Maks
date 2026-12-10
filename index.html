@@ -761,7 +761,7 @@ button.cal-cell.done:hover{ background:var(--acc-deep); }
 // Dane planu treningowego — Maks
 window.PLAN = {
   "client": {
-    "name": "Metoda 1×4",
+    "name": "Metoda 1×4 — 3 serie",
     "goal": "Budowa masy mięśniowej i nauka techniki nóg",
     "goalShort": "Masa + technika nóg",
     "level": "Średniozaawansowany",
@@ -770,38 +770,38 @@ window.PLAN = {
     "duration": "4 tygodnie",
     "frequency": "3× / tydz. + opcj. 4.",
     "trainingDays": "3× / tydz. + opcj. 4.",
-    "planTitle": "Metoda 1×4",
+    "planTitle": "4 ćwiczenia · 3 serie",
     "planSubtitle": "Klatka / Nogi / Plecy / Akcesoria",
     "vol": "blok 02 / 2026"
   },
   "tempoLegend": {
-    "title": "Jak działa metoda 1×4?",
-    "desc": "1 seria robocza do upadku na każde z 4 ćwiczeń. Co tydzień celujesz w +1 powtórzenie.",
+    "title": "Jak wyglądają serie?",
+    "desc": "Każde ćwiczenie to 3 serie: rozgrzewka, mocna seria i seria do upadku.",
     "parts": [
       {
-        "d": "50%",
-        "k": "Rozgrzewka",
-        "v": "1 seria na 50% ciężaru roboczego przed każdym ćwiczeniem"
+        "d": "1",
+        "k": "Luźno",
+        "v": "50% ciężaru roboczego, ok. 10 powtórzeń — rozgrzewka ruchu"
       },
       {
-        "d": "0",
+        "d": "2",
+        "k": "Mocno",
+        "v": "90–95% ciężaru, 2–3 powtórzenia w zapasie"
+      },
+      {
+        "d": "3",
         "k": "Upadek",
-        "v": "ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia — koniec serii"
+        "v": "pełny ciężar, do momentu, aż nie zrobisz pełnego czystego powtórzenia"
       },
       {
         "d": "6–10",
         "k": "Zakres",
-        "v": "dobierz ciężar tak, żeby upadek wypadł w 6–10 powtórzeniach"
-      },
-      {
-        "d": "10",
-        "k": "Próg",
-        "v": "przy 10 powtórzeniach dokładasz ciężar i wracasz do dołu zakresu"
+        "v": "ciężar dobierasz tak, żeby upadek w 3. serii wypadł w 6–10 powtórzeniach"
       }
     ],
     "example": {
-      "code": "8 → 9 → 10 → +kg",
-      "desc": "Tydzień temu 8 powtórzeń? Dziś cel to 9. Przy 10 zwiększasz ciężar i zaczynasz znów od ok. 6."
+      "code": "40 · 72 · 80 kg",
+      "desc": "Przykład przy ciężarze roboczym 80 kg: seria 1 — 40 kg, seria 2 — 72–76 kg, seria 3 — 80 kg do upadku."
     }
   },
   "days": [
@@ -810,10 +810,10 @@ window.PLAN = {
       "day": "D1",
       "dayFull": "Dzień 1",
       "focus": "Klatka, barki i triceps",
-      "duration": "ok. 30–40 min",
+      "duration": "ok. 40–50 min",
       "warmup": {
-        "time": "5–8 min",
-        "description": "5 minut lekkiego cardio, potem przed KAŻDYM ćwiczeniem 1 seria rozgrzewkowa na 50% ciężaru roboczego (ok. 8–10 lekkich powtórzeń), 1–2 min przerwy i seria robocza.",
+        "time": "5 min",
+        "description": "5 minut lekkiego cardio i krótka mobilizacja. Rozgrzewka konkretnego ćwiczenia to jego 1. seria (50% ciężaru), więc osobnych serii rozgrzewkowych już nie ma.",
         "items": [
           {
             "name": "Orbitrek / rowerek",
@@ -822,10 +822,6 @@ window.PLAN = {
           {
             "name": "Przeprosty z gumą + face pull z gumą",
             "spec": "1 × 10–15"
-          },
-          {
-            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
-            "spec": "1 × 50%"
           }
         ],
         "warn": "Upadek = ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia. Bez oszukiwanych powtórzeń."
@@ -843,13 +839,13 @@ window.PLAN = {
             "Przedni akton barków",
             "Triceps"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Ławka ok. 30°, pełny zakres, kontrola w dół 2–3 s."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Ławka ok. 30°, pełny zakres, kontrola w dół 2–3 s."
         },
         {
           "name": "Rozpiętki na maszynie (butterfly)",
@@ -857,13 +853,13 @@ window.PLAN = {
           "groups": [
             "Klatka piersiowa"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Lekko ugięte łokcie, pełne rozciągnięcie klatki, ściśnij w środku."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Lekko ugięte łokcie, pełne rozciągnięcie klatki, ściśnij w środku."
         },
         {
           "name": "Wznosy bokiem na wyciągu jednorącz",
@@ -871,13 +867,13 @@ window.PLAN = {
           "groups": [
             "Boczny akton barków"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10 / rękę",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "1 min między rękami",
-          "cue": "Linka zza pleców, ręka prowadzi łokciem do wysokości barku."
+          "rest": "1–2 min (po obu rękach)",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Linka zza pleców, ręka prowadzi łokciem do wysokości barku."
         },
         {
           "name": "Prostowanie ramion na wyciągu prostym drążkiem",
@@ -885,13 +881,13 @@ window.PLAN = {
           "groups": [
             "Triceps"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Łokcie przyklejone do boków, pełny wyprost w dole."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Łokcie przyklejone do boków, pełny wyprost w dole."
         }
       ]
     },
@@ -900,10 +896,10 @@ window.PLAN = {
       "day": "D2",
       "dayFull": "Dzień 2",
       "focus": "Nogi",
-      "duration": "ok. 30–40 min",
+      "duration": "ok. 40–50 min",
       "warmup": {
-        "time": "5–8 min",
-        "description": "5 minut lekkiego cardio, potem przed KAŻDYM ćwiczeniem 1 seria rozgrzewkowa na 50% ciężaru roboczego (ok. 8–10 lekkich powtórzeń), 1–2 min przerwy i seria robocza.",
+        "time": "5 min",
+        "description": "5 minut lekkiego cardio i krótka mobilizacja. Rozgrzewka konkretnego ćwiczenia to jego 1. seria (50% ciężaru), więc osobnych serii rozgrzewkowych już nie ma.",
         "items": [
           {
             "name": "Orbitrek / rowerek",
@@ -912,10 +908,6 @@ window.PLAN = {
           {
             "name": "Krążenia bioder + mobilizacja kostek",
             "spec": "1 × 10–15"
-          },
-          {
-            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
-            "spec": "1 × 50%"
           }
         ],
         "warn": "RDL do upadku technicznego: seria kończy się, gdy plecy przestają być neutralne — nie wcześniej, nie później."
@@ -932,13 +924,13 @@ window.PLAN = {
             "Czworogłowe uda",
             "Pośladki"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Pełny zakres bez odrywania miednicy od oparcia."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Pełny zakres bez odrywania miednicy od oparcia."
         },
         {
           "name": "Rumuński martwy ciąg (RDL) ze sztangą",
@@ -948,13 +940,13 @@ window.PLAN = {
             "Pośladki",
             "Prostowniki grzbietu"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Plecy neutralne, biodra w tył, sztanga blisko ud. Zaokrąglone plecy = koniec serii."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Plecy neutralne, biodra w tył, sztanga blisko ud. Zaokrąglone plecy = koniec serii."
         },
         {
           "name": "Prostowanie nóg na maszynie",
@@ -962,13 +954,13 @@ window.PLAN = {
           "groups": [
             "Czworogłowe uda"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Pauza 1 s w pełnym wyproście, powolne opuszczanie."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Pauza 1 s w pełnym wyproście, powolne opuszczanie."
         },
         {
           "name": "Uginanie nóg siedząc na maszynie",
@@ -976,13 +968,13 @@ window.PLAN = {
           "groups": [
             "Dwugłowe uda"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Pełne rozciągnięcie na górze, biodra dociśnięte do siedziska."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Pełne rozciągnięcie na górze, biodra dociśnięte do siedziska."
         }
       ]
     },
@@ -991,10 +983,10 @@ window.PLAN = {
       "day": "D3",
       "dayFull": "Dzień 3",
       "focus": "Plecy i biceps",
-      "duration": "ok. 30–40 min",
+      "duration": "ok. 40–50 min",
       "warmup": {
-        "time": "5–8 min",
-        "description": "5 minut lekkiego cardio, potem przed KAŻDYM ćwiczeniem 1 seria rozgrzewkowa na 50% ciężaru roboczego (ok. 8–10 lekkich powtórzeń), 1–2 min przerwy i seria robocza.",
+        "time": "5 min",
+        "description": "5 minut lekkiego cardio i krótka mobilizacja. Rozgrzewka konkretnego ćwiczenia to jego 1. seria (50% ciężaru), więc osobnych serii rozgrzewkowych już nie ma.",
         "items": [
           {
             "name": "Orbitrek / rowerek",
@@ -1003,10 +995,6 @@ window.PLAN = {
           {
             "name": "Zwis na drążku + face pull z gumą",
             "spec": "1 × 10–15"
-          },
-          {
-            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
-            "spec": "1 × 50%"
           }
         ],
         "warn": "PLECY: przy bólu środka pleców przerwij ćwiczenie — nie dociskaj na siłę."
@@ -1024,13 +1012,13 @@ window.PLAN = {
             "Obły większy",
             "Biceps"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Drążek do górnej części klatki, bez bujania tułowiem."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Drążek do górnej części klatki, bez bujania tułowiem."
         },
         {
           "name": "Wiosłowanie z oparciem klatki (maszyna lub hantle na ławce skośnej)",
@@ -1040,13 +1028,13 @@ window.PLAN = {
             "Środek pleców",
             "Tylny akton barków"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Klatka oparta — zero obciążenia odcinka lędźwiowego. Jeśli nie ma maszyny z oparciem, rób hantlami przodem do ławki skośnej."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Klatka oparta — zero obciążenia odcinka lędźwiowego. Jeśli nie ma maszyny z oparciem, rób hantlami przodem do ławki skośnej."
         },
         {
           "name": "Odwrotne rozpiętki na maszynie (tylne aktony)",
@@ -1055,13 +1043,13 @@ window.PLAN = {
             "Tylny akton barków",
             "Środek pleców"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Ręce prowadź szeroko w bok, bez ściągania łopatek na siłę."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Ręce prowadź szeroko w bok, bez ściągania łopatek na siłę."
         },
         {
           "name": "Uginanie hantli na ławce skośnej",
@@ -1069,13 +1057,13 @@ window.PLAN = {
           "groups": [
             "Biceps"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Pełny wyprost w dole, bez bujania."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Pełny wyprost w dole, bez bujania."
         }
       ]
     },
@@ -1084,10 +1072,10 @@ window.PLAN = {
       "day": "D4",
       "dayFull": "Dzień 4 (opcjonalny)",
       "focus": "Akcesoria — szyja, przedramiona, brzuch, łydki",
-      "duration": "ok. 25–30 min",
+      "duration": "ok. 30–35 min",
       "warmup": {
         "time": "5 min",
-        "description": "5 minut lekkiego cardio i krążenia głowy, nadgarstków i kostek. Potem jak zawsze: 1 seria rozgrzewkowa (50%) i 1 seria robocza do upadku.",
+        "description": "5 minut lekkiego cardio i krótka mobilizacja. Rozgrzewka konkretnego ćwiczenia to jego 1. seria (50% ciężaru), więc osobnych serii rozgrzewkowych już nie ma.",
         "items": [
           {
             "name": "Orbitrek / rowerek",
@@ -1096,10 +1084,6 @@ window.PLAN = {
           {
             "name": "Krążenia głowy i nadgarstków",
             "spec": "10 / stronę"
-          },
-          {
-            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
-            "spec": "1 × 50%"
           }
         ],
         "warn": "SZYJA: lekki ciężar i pełna kontrola. Żadnych szarpnięć."
@@ -1115,13 +1099,13 @@ window.PLAN = {
           "groups": [
             "Mięśnie szyi"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 10–15",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "10–15",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Leżysz na ławce, talerz na czole przez ręcznik. Zacznij od 2,5–5 kg, wolne tempo."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Leżysz na ławce, talerz na czole przez ręcznik. Zacznij od 2,5–5 kg, wolne tempo."
         },
         {
           "name": "Zwijanie linki z ciężarem (wrist roller)",
@@ -1129,13 +1113,13 @@ window.PLAN = {
           "groups": [
             "Przedramiona"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 1–2 pełne zwinięcia",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "1–2 pełne zwinięcia",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Ręce wyprostowane przed sobą. Jeśli nie ma wrist rollera — uginanie nadgarstków ze sztangą na ławce."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Ręce wyprostowane przed sobą. Jeśli nie ma wrist rollera — uginanie nadgarstków ze sztangą na ławce."
         },
         {
           "name": "Spięcia brzucha na wyciągu klęcząc",
@@ -1143,13 +1127,13 @@ window.PLAN = {
           "groups": [
             "Prosty brzucha"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Biodra nieruchome, zwijasz tułów łokciami do kolan."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Biodra nieruchome, zwijasz tułów łokciami do kolan."
         },
         {
           "name": "Wspięcia na palce stojąc",
@@ -1157,13 +1141,13 @@ window.PLAN = {
           "groups": [
             "Łydki"
           ],
-          "sets": 1,
-          "setsTxt": "1 / 1 / 1 / 1",
-          "dose": "1 × 6–10",
+          "sets": 3,
+          "setsTxt": "3 / 3 / 3 / 3",
+          "dose": "50% · 90–95% · upadek",
           "reps": "6–10",
           "rir": "0 / 0 / 0 / 0",
-          "rest": "2 min",
-          "cue": "Pełne rozciągnięcie w dole, pauza 1 s."
+          "rest": "1–2 min",
+          "cue": "Seria 1: 50% ciężaru, luźno. Seria 2: 90–95% ciężaru, zostaw 2–3 powt. w zapasie. Seria 3: pełny ciężar do upadku. Pełne rozciągnięcie w dole, pauza 1 s."
         }
       ]
     }
@@ -1191,18 +1175,18 @@ window.PLAN = {
     "rules": [
       {
         "n": 1,
-        "title": "Metoda 1×4",
-        "body": "4 ćwiczenia na trening. Na każde ćwiczenie 1 seria rozgrzewkowa (50% ciężaru roboczego) i 1 seria robocza do upadku. Nic więcej."
+        "title": "Serie",
+        "body": "4 ćwiczenia na trening, na każde 3 serie. 1. seria luźno na 50% ciężaru. 2. seria na 90–95% ciężaru, 2–3 powtórzenia w zapasie. 3. seria pełnym ciężarem do upadku."
       },
       {
         "n": 2,
         "title": "Co to jest upadek",
-        "body": "Robisz serię tak daleko, jak się da z dobrą techniką i kontrolą. Gdy ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia w pełnym zakresie — to jest upadek."
+        "body": "Dotyczy tylko 3. serii. Robisz ją tak daleko, jak się da z dobrą techniką i kontrolą. Gdy ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia — to jest upadek."
       },
       {
         "n": 3,
         "title": "Zakres i progresja",
-        "body": "Ciężar dobierasz tak, żeby upadek wypadł w 6–10 powtórzeniach. Co tydzień cel to +1 powtórzenie na każdym ćwiczeniu. Przy 10 powtórzeniach zwiększasz ciężar i wracasz na dół zakresu."
+        "body": "Ciężar roboczy dobierasz tak, żeby upadek w 3. serii wypadł w 6–10 powtórzeniach. Co tydzień cel to +1 powtórzenie w 3. serii. Przy 10 powtórzeniach zwiększasz ciężar i wracasz na dół zakresu. Serie 1 i 2 przeliczasz od nowego ciężaru."
       },
       {
         "n": 4,
@@ -1217,19 +1201,19 @@ window.PLAN = {
       {
         "n": 6,
         "title": "Zapisuj wyniki",
-        "body": "Po każdej serii roboczej wpisz ciężar i powtórzenia. Bez tego nie wiesz, ile masz zrobić w następnym tygodniu."
+        "body": "Wpisuj ciężar i powtórzenia wszystkich 3 serii. Progresję liczysz z 3. serii."
       }
     ],
     "progress": [
       {
         "wk": "T1",
         "load": "Start",
-        "note": "Dobierz ciężar na 6–10 powtórzeń do upadku i zapisz wynik."
+        "note": "Dobierz ciężar tak, żeby 3. seria do upadku wypadła w 6–10 powtórzeniach i zapisz wynik."
       },
       {
         "wk": "T2",
         "load": "+1 powt.",
-        "note": "Na każdym ćwiczeniu o 1 powtórzenie więcej niż w T1."
+        "note": "W 3. serii każdego ćwiczenia o 1 powtórzenie więcej niż w T1."
       },
       {
         "wk": "T3",
@@ -1244,19 +1228,24 @@ window.PLAN = {
     ],
     "start": [
       {
-        "k": "Seria rozgrzewkowa",
+        "k": "Seria 1",
         "v": "50% ciężaru roboczego",
-        "n": "ok. 8–10 lekkich powtórzeń"
+        "n": "luźno, ok. 10 powtórzeń"
       },
       {
-        "k": "Seria robocza",
-        "v": "ciężar na 6–10 do upadku",
-        "n": "w T1 dobierasz, potem tylko +1 powtórzenie"
+        "k": "Seria 2",
+        "v": "90–95% ciężaru roboczego",
+        "n": "2–3 powtórzenia w zapasie"
+      },
+      {
+        "k": "Seria 3",
+        "v": "ciężar roboczy do upadku",
+        "n": "w T1 dobierasz go tak, żeby wyszło 6–10"
       },
       {
         "k": "Przerwa",
         "v": "1–2 min",
-        "n": "po serii rozgrzewkowej i między ćwiczeniami"
+        "n": "między seriami i ćwiczeniami"
       },
       {
         "k": "Neck curl",
