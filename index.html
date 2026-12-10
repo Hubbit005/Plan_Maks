@@ -761,42 +761,47 @@ button.cal-cell.done:hover{ background:var(--acc-deep); }
 // Dane planu treningowego — Maks
 window.PLAN = {
   "client": {
-    "name": "Góra / Dół / Full body",
+    "name": "Metoda 1×4",
     "goal": "Budowa masy mięśniowej i nauka techniki nóg",
     "goalShort": "Masa + technika nóg",
     "level": "Średniozaawansowany",
     "levelShort": "Średniozaawansowany",
     "weight": "75 kg · 183 cm",
     "duration": "4 tygodnie",
-    "frequency": "3× / tydz.",
-    "trainingDays": "3× / tydz.",
-    "planTitle": "Góra / Dół / Full body",
-    "planSubtitle": "Góra / Dół / FBW",
+    "frequency": "3× / tydz. + opcj. 4.",
+    "trainingDays": "3× / tydz. + opcj. 4.",
+    "planTitle": "Metoda 1×4",
+    "planSubtitle": "Klatka / Nogi / Plecy / Akcesoria",
     "vol": "blok 02 / 2026"
   },
   "tempoLegend": {
-    "title": "Co to jest RIR?",
-    "desc": "RIR = ile powtórzeń zostaje w zapasie na koniec serii.",
+    "title": "Jak działa metoda 1×4?",
+    "desc": "1 seria robocza do upadku na każde z 4 ćwiczeń. Co tydzień celujesz w +1 powtórzenie.",
     "parts": [
       {
-        "d": "2",
-        "k": "Ciężko",
-        "v": "2 powtórzenia w zapasie — tydzień 1, dobór ciężarów"
-      },
-      {
-        "d": "1",
-        "k": "Bardzo ciężko",
-        "v": "jeszcze tylko 1 czyste powtórzenie — limit dla dużych bojów"
+        "d": "50%",
+        "k": "Rozgrzewka",
+        "v": "1 seria na 50% ciężaru roboczego przed każdym ćwiczeniem"
       },
       {
         "d": "0",
         "k": "Upadek",
-        "v": "kolejne powtórzenie niemożliwe — tylko ćwiczenie dodatkowe i średnie w T4"
+        "v": "ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia — koniec serii"
+      },
+      {
+        "d": "6–10",
+        "k": "Zakres",
+        "v": "dobierz ciężar tak, żeby upadek wypadł w 6–10 powtórzeniach"
+      },
+      {
+        "d": "10",
+        "k": "Próg",
+        "v": "przy 10 powtórzeniach dokładasz ciężar i wracasz do dołu zakresu"
       }
     ],
     "example": {
-      "code": "2 / 1 / 1 / 1",
-      "desc": "RIR w kolejnych tygodniach T1 / T2 / T3 / T4. Tak samo zapisane są serie: 3 / 3 / 4 / 4."
+      "code": "8 → 9 → 10 → +kg",
+      "desc": "Tydzień temu 8 powtórzeń? Dziś cel to 9. Przy 10 zwiększasz ciężar i zaczynasz znów od ok. 6."
     }
   },
   "days": [
@@ -804,110 +809,89 @@ window.PLAN = {
       "n": 1,
       "day": "D1",
       "dayFull": "Dzień 1",
-      "focus": "Góra — klatka, plecy, barki",
-      "duration": "ok. 50 min",
+      "focus": "Klatka, barki i triceps",
+      "duration": "ok. 30–40 min",
       "warmup": {
-        "time": "7–8 min",
-        "description": "3–4 minuty lekkiego cardio, mobilizacja barków i łopatek, potem 2–3 serie rozgrzewkowe wyciskania (ok. 40%, 60%, 80% ciężaru roboczego).",
+        "time": "5–8 min",
+        "description": "5 minut lekkiego cardio, potem przed KAŻDYM ćwiczeniem 1 seria rozgrzewkowa na 50% ciężaru roboczego (ok. 8–10 lekkich powtórzeń), 1–2 min przerwy i seria robocza.",
         "items": [
           {
-            "name": "Orbitrek / wioślarz",
-            "spec": "3–4 min · lekko"
+            "name": "Orbitrek / rowerek",
+            "spec": "5 min · lekko"
           },
           {
             "name": "Przeprosty z gumą + face pull z gumą",
-            "spec": "1 × 15 + 1 × 15"
+            "spec": "1 × 10–15"
           },
           {
-            "name": "Serie rozgrzewkowe 1. ćwiczenia",
-            "spec": "40% · 60% · 80%"
+            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
+            "spec": "1 × 50%"
           }
         ],
-        "warn": "PLECY: przy bólu środka pleców przerwij ćwiczenie — nie dociskaj na siłę."
+        "warn": "Upadek = ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia. Bez oszukiwanych powtórzeń."
       },
       "cooldown": [
         "Rozciąganie klatki przy ścianie — 30 sek / stronę",
-        "Zwis na drążku — 2 × 20–30 sek",
         "Rozciąganie tricepsa nad głową — 30 sek / rękę"
       ],
       "exercises": [
         {
-          "name": "Wyciskanie sztangi na ławce płaskiej",
-          "en": "Barbell Bench Press",
-          "groups": [
-            "Klatka piersiowa",
-            "Przedni akton barków",
-            "Triceps"
-          ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 6–8",
-          "reps": "6–8",
-          "rir": "2 / 1 / 1 / 1",
-          "rest": "2 min",
-          "cue": "Łopatki ściągnięte, stopy w podłodze, sztanga do dolnej części klatki."
-        },
-        {
-          "name": "Wiosłowanie hantlem na ławce skośnej (przodem do ławki)",
-          "en": "Chest-Supported Dumbbell Row",
-          "groups": [
-            "Najszerszy grzbietu",
-            "Środek pleców",
-            "Tylny akton barków"
-          ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 8–10",
-          "reps": "8–10",
-          "rir": "2 / 1 / 1 / 1",
-          "rest": "2 min",
-          "cue": "Klatka oparta o ławkę — zero obciążenia odcinka lędźwiowego."
-        },
-        {
-          "name": "Wyciskanie hantli na ławce skośnej 30°",
+          "name": "Wyciskanie hantli na ławce skośnej",
           "en": "Incline Dumbbell Press",
           "groups": [
             "Górna część klatki",
             "Przedni akton barków",
             "Triceps"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 8–12",
-          "reps": "8–12",
-          "rir": "2 / 1 / 1 / 0–1",
-          "rest": "90 s",
-          "cue": "Pełny zakres ruchu, kontrola w dół 2–3 s."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Ławka ok. 30°, pełny zakres, kontrola w dół 2–3 s."
         },
         {
-          "name": "Ściąganie linki jednorącz na wyciągu górnym",
-          "en": "Single-Arm Cable Lat Pulldown",
+          "name": "Rozpiętki na maszynie (butterfly)",
+          "en": "Machine Chest Fly",
           "groups": [
-            "Najszerszy grzbietu",
-            "Obły większy",
-            "Biceps"
+            "Klatka piersiowa"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–12",
-          "reps": "10–12 / rękę",
-          "rir": "2 / 1 / 1 / 0–1",
-          "rest": "60 s po obu rękach",
-          "cue": "Siad bokiem lub klęk przy wyciągu. Pełne rozciągnięcie w górze, łokieć ciągnij do biodra. Zaczynaj od słabszej ręki."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Lekko ugięte łokcie, pełne rozciągnięcie klatki, ściśnij w środku."
         },
         {
-          "name": "Wznosy hantli bokiem stojąc",
-          "en": "Dumbbell Lateral Raise",
+          "name": "Wznosy bokiem na wyciągu jednorącz",
+          "en": "Cable Lateral Raise",
           "groups": [
             "Boczny akton barków"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 12–15",
-          "reps": "12–15",
-          "rir": "1 / 1 / 0–1 / 0",
-          "rest": "45–60 s",
-          "cue": "Łokcie lekko ugięte, ręce do wysokości barków."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10 / rękę",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "1 min między rękami",
+          "cue": "Linka zza pleców, ręka prowadzi łokciem do wysokości barku."
+        },
+        {
+          "name": "Prostowanie ramion na wyciągu prostym drążkiem",
+          "en": "Straight-Bar Cable Pushdown",
+          "groups": [
+            "Triceps"
+          ],
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Łokcie przyklejone do boków, pełny wyprost w dole."
         }
       ]
     },
@@ -915,52 +899,46 @@ window.PLAN = {
       "n": 2,
       "day": "D2",
       "dayFull": "Dzień 2",
-      "focus": "Dół — przysiad, tył uda, czwórki",
-      "duration": "ok. 50 min",
+      "focus": "Nogi",
+      "duration": "ok. 30–40 min",
       "warmup": {
-        "time": "7–8 min",
-        "description": "3–4 minuty lekkiego cardio, mobilizacja bioder i kostek, przysiady z własną masą, potem 2–3 serie rozgrzewkowe przysiadu (ok. 40%, 60%, 80% ciężaru roboczego).",
+        "time": "5–8 min",
+        "description": "5 minut lekkiego cardio, potem przed KAŻDYM ćwiczeniem 1 seria rozgrzewkowa na 50% ciężaru roboczego (ok. 8–10 lekkich powtórzeń), 1–2 min przerwy i seria robocza.",
         "items": [
           {
-            "name": "Rowerek / orbitrek",
-            "spec": "3–4 min · lekko"
+            "name": "Orbitrek / rowerek",
+            "spec": "5 min · lekko"
           },
           {
             "name": "Krążenia bioder + mobilizacja kostek",
-            "spec": "10 / stronę"
+            "spec": "1 × 10–15"
           },
           {
-            "name": "Przysiad z własną masą",
-            "spec": "1 × 10"
-          },
-          {
-            "name": "Serie rozgrzewkowe 1. ćwiczenia",
-            "spec": "40% · 60% · 80%"
+            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
+            "spec": "1 × 50%"
           }
         ],
-        "warn": "NOGI: technika przed ciężarem. Przysiad i RDL nigdy do upadku — minimum RIR 1."
+        "warn": "RDL do upadku technicznego: seria kończy się, gdy plecy przestają być neutralne — nie wcześniej, nie później."
       },
       "cooldown": [
         "Rozciąganie zginaczy bioder w klęku — 30 sek / nogę",
-        "Rozciąganie tyłu uda leżąc — 30 sek / nogę",
-        "Rozciąganie łydek przy ścianie — 30 sek / nogę"
+        "Rozciąganie tyłu uda leżąc — 30 sek / nogę"
       ],
       "exercises": [
         {
-          "name": "Przysiad ze sztangą na plecach",
-          "en": "Barbell Back Squat",
+          "name": "Wypychanie nóg na suwnicy",
+          "en": "Leg Press",
           "groups": [
             "Czworogłowe uda",
-            "Pośladki",
-            "Prostowniki grzbietu"
+            "Pośladki"
           ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 6–8",
-          "reps": "6–8",
-          "rir": "2 / 1 / 1 / 1",
-          "rest": "2–2,5 min",
-          "cue": "Technika przed ciężarem, głębokość minimum do równoległej."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Pełny zakres bez odrywania miednicy od oparcia."
         },
         {
           "name": "Rumuński martwy ciąg (RDL) ze sztangą",
@@ -970,42 +948,13 @@ window.PLAN = {
             "Pośladki",
             "Prostowniki grzbietu"
           ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 8–10",
-          "reps": "8–10",
-          "rir": "2 / 1 / 1 / 1",
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
           "rest": "2 min",
-          "cue": "Plecy neutralne, biodra w tył, sztanga blisko ud."
-        },
-        {
-          "name": "Wypychanie nóg na suwnicy",
-          "en": "Leg Press",
-          "groups": [
-            "Czworogłowe uda",
-            "Pośladki"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–12",
-          "reps": "10–12",
-          "rir": "2 / 1 / 1 / 0–1",
-          "rest": "90 s",
-          "cue": "Pełny zakres bez odrywania miednicy od oparcia."
-        },
-        {
-          "name": "Uginanie nóg leżąc na maszynie",
-          "en": "Lying Leg Curl",
-          "groups": [
-            "Dwugłowe uda"
-          ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–12",
-          "reps": "10–12",
-          "rir": "2 / 1 / 1 / 0–1",
-          "rest": "75 s",
-          "cue": "Kontrola w fazie opuszczania."
+          "cue": "Plecy neutralne, biodra w tył, sztanga blisko ud. Zaokrąglone plecy = koniec serii."
         },
         {
           "name": "Prostowanie nóg na maszynie",
@@ -1013,13 +962,27 @@ window.PLAN = {
           "groups": [
             "Czworogłowe uda"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 12–15",
-          "reps": "12–15",
-          "rir": "1 / 1 / 0–1 / 0",
-          "rest": "45–60 s",
-          "cue": "Pauza 1 s w pełnym wyproście, powolne opuszczanie 2–3 s."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Pauza 1 s w pełnym wyproście, powolne opuszczanie."
+        },
+        {
+          "name": "Uginanie nóg siedząc na maszynie",
+          "en": "Seated Leg Curl",
+          "groups": [
+            "Dwugłowe uda"
+          ],
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Pełne rozciągnięcie na górze, biodra dociśnięte do siedziska."
         }
       ]
     },
@@ -1027,109 +990,180 @@ window.PLAN = {
       "n": 3,
       "day": "D3",
       "dayFull": "Dzień 3",
-      "focus": "Full body — barki, plecy, nogi jednonóż, klatka, biceps",
-      "duration": "ok. 50 min",
+      "focus": "Plecy i biceps",
+      "duration": "ok. 30–40 min",
       "warmup": {
-        "time": "7–8 min",
-        "description": "3–4 minuty lekkiego cardio, mobilizacja barków i bioder, potem 2–3 serie rozgrzewkowe wyciskania nad głowę (ok. 40%, 60%, 80% ciężaru roboczego).",
+        "time": "5–8 min",
+        "description": "5 minut lekkiego cardio, potem przed KAŻDYM ćwiczeniem 1 seria rozgrzewkowa na 50% ciężaru roboczego (ok. 8–10 lekkich powtórzeń), 1–2 min przerwy i seria robocza.",
         "items": [
           {
-            "name": "Orbitrek / wioślarz",
-            "spec": "3–4 min · lekko"
+            "name": "Orbitrek / rowerek",
+            "spec": "5 min · lekko"
           },
           {
-            "name": "Face pull z gumą + krążenia bioder",
-            "spec": "2 × 15 + 10 / stronę"
+            "name": "Zwis na drążku + face pull z gumą",
+            "spec": "1 × 10–15"
           },
           {
-            "name": "Serie rozgrzewkowe 1. ćwiczenia",
-            "spec": "40% · 60% · 80%"
+            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
+            "spec": "1 × 50%"
           }
         ],
         "warn": "PLECY: przy bólu środka pleców przerwij ćwiczenie — nie dociskaj na siłę."
       },
       "cooldown": [
         "Zwis na drążku — 2 × 20–30 sek",
-        "Rozciąganie zginaczy bioder w klęku — 30 sek / nogę",
         "Rozciąganie bicepsa przy ścianie — 30 sek / rękę"
       ],
       "exercises": [
         {
-          "name": "Wyciskanie hantli nad głowę siedząc",
-          "en": "Seated Dumbbell Shoulder Press",
-          "groups": [
-            "Przedni akton barków",
-            "Boczny akton barków",
-            "Triceps"
-          ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 8–10",
-          "reps": "8–10",
-          "rir": "2 / 1 / 1 / 1",
-          "rest": "2 min",
-          "cue": "Oparcie ustawione prawie pionowo."
-        },
-        {
-          "name": "Podciąganie nachwytem",
-          "en": "Pull-Up",
+          "name": "Ściąganie drążka wyciągu górnego szerokim nachwytem",
+          "en": "Wide-Grip Lat Pulldown",
           "groups": [
             "Najszerszy grzbietu",
             "Obły większy",
             "Biceps"
           ],
-          "sets": 4,
-          "setsTxt": "3 / 3 / 4 / 4",
-          "dose": "3–4 × 6–10",
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
           "reps": "6–10",
-          "rir": "2 / 1 / 1 / 1",
+          "rir": "0 / 0 / 0 / 0",
           "rest": "2 min",
-          "cue": "Pełny zwis, broda nad drążek. Gdy wychodzi 10+ — dociąż."
+          "cue": "Drążek do górnej części klatki, bez bujania tułowiem."
         },
         {
-          "name": "Przysiad bułgarski z hantlami",
-          "en": "Dumbbell Bulgarian Split Squat",
+          "name": "Wiosłowanie z oparciem klatki (maszyna lub hantle na ławce skośnej)",
+          "en": "Chest-Supported Row",
           "groups": [
-            "Czworogłowe uda",
-            "Pośladki"
+            "Najszerszy grzbietu",
+            "Środek pleców",
+            "Tylny akton barków"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 8–10",
-          "reps": "8–10 / nogę",
-          "rir": "2 / 1 / 1 / 0–1",
-          "rest": "60–90 s",
-          "cue": "Zaczynaj od słabszej nogi."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Klatka oparta — zero obciążenia odcinka lędźwiowego. Jeśli nie ma maszyny z oparciem, rób hantlami przodem do ławki skośnej."
         },
         {
-          "name": "Wyciskanie na maszynie siedząc (chest press)",
-          "en": "Seated Machine Chest Press",
+          "name": "Odwrotne rozpiętki na maszynie (tylne aktony)",
+          "en": "Reverse Pec Deck",
           "groups": [
-            "Klatka piersiowa",
-            "Przedni akton barków",
-            "Triceps"
+            "Tylny akton barków",
+            "Środek pleców"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 8–12",
-          "reps": "8–12",
-          "rir": "2 / 1 / 1 / 0–1",
-          "rest": "90 s",
-          "cue": "Uchwyty na wysokości środka klatki, łopatki dociśnięte do oparcia. Maszyna jest stabilna, więc w T4 możesz bezpiecznie dojść blisko upadku."
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Ręce prowadź szeroko w bok, bez ściągania łopatek na siłę."
         },
         {
           "name": "Uginanie hantli na ławce skośnej",
           "en": "Incline Dumbbell Curl",
           "groups": [
-            "Biceps (głowa długa)"
+            "Biceps"
           ],
-          "sets": 3,
-          "setsTxt": "3 / 3 / 3 / 3",
-          "dose": "3 × 10–12",
-          "reps": "10–12",
-          "rir": "1 / 1 / 0–1 / 0",
-          "rest": "45–60 s",
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
           "cue": "Pełny wyprost w dole, bez bujania."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "day": "D4",
+      "dayFull": "Dzień 4 (opcjonalny)",
+      "focus": "Akcesoria — szyja, przedramiona, brzuch, łydki",
+      "duration": "ok. 25–30 min",
+      "warmup": {
+        "time": "5 min",
+        "description": "5 minut lekkiego cardio i krążenia głowy, nadgarstków i kostek. Potem jak zawsze: 1 seria rozgrzewkowa (50%) i 1 seria robocza do upadku.",
+        "items": [
+          {
+            "name": "Orbitrek / rowerek",
+            "spec": "5 min · lekko"
+          },
+          {
+            "name": "Krążenia głowy i nadgarstków",
+            "spec": "10 / stronę"
+          },
+          {
+            "name": "Seria rozgrzewkowa przed każdym ćwiczeniem",
+            "spec": "1 × 50%"
+          }
+        ],
+        "warn": "SZYJA: lekki ciężar i pełna kontrola. Żadnych szarpnięć."
+      },
+      "cooldown": [
+        "Rozciąganie przedramion — 30 sek / rękę",
+        "Rozciąganie łydek przy ścianie — 30 sek / nogę"
+      ],
+      "exercises": [
+        {
+          "name": "Unoszenie głowy leżąc z talerzem (neck curl)",
+          "en": "Neck Curl",
+          "groups": [
+            "Mięśnie szyi"
+          ],
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 10–15",
+          "reps": "10–15",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Leżysz na ławce, talerz na czole przez ręcznik. Zacznij od 2,5–5 kg, wolne tempo."
+        },
+        {
+          "name": "Zwijanie linki z ciężarem (wrist roller)",
+          "en": "Wrist Roller",
+          "groups": [
+            "Przedramiona"
+          ],
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 1–2 pełne zwinięcia",
+          "reps": "1–2 pełne zwinięcia",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Ręce wyprostowane przed sobą. Jeśli nie ma wrist rollera — uginanie nadgarstków ze sztangą na ławce."
+        },
+        {
+          "name": "Spięcia brzucha na wyciągu klęcząc",
+          "en": "Cable Crunch",
+          "groups": [
+            "Prosty brzucha"
+          ],
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Biodra nieruchome, zwijasz tułów łokciami do kolan."
+        },
+        {
+          "name": "Wspięcia na palce stojąc",
+          "en": "Standing Calf Raise",
+          "groups": [
+            "Łydki"
+          ],
+          "sets": 1,
+          "setsTxt": "1 / 1 / 1 / 1",
+          "dose": "1 × 6–10",
+          "reps": "6–10",
+          "rir": "0 / 0 / 0 / 0",
+          "rest": "2 min",
+          "cue": "Pełne rozciągnięcie w dole, pauza 1 s."
         }
       ]
     }
@@ -1157,92 +1191,77 @@ window.PLAN = {
     "rules": [
       {
         "n": 1,
-        "title": "Podwójna progresja",
-        "body": "Gdy we wszystkich seriach wpada górny zakres powtórzeń przy zadanym RIR — następnym razem dodaj ciężar: +2,5 kg na sztangę, +1–2 kg na hantel. Potem wracasz do dołu zakresu."
+        "title": "Metoda 1×4",
+        "body": "4 ćwiczenia na trening. Na każde ćwiczenie 1 seria rozgrzewkowa (50% ciężaru roboczego) i 1 seria robocza do upadku. Nic więcej."
       },
       {
         "n": 2,
-        "title": "Główne boje nigdy do upadku",
-        "body": "2 duże ćwiczenia każdego dnia (przysiad, RDL, wyciskania, wiosłowanie, podciąganie) — minimum RIR 1. Do upadku idą tylko ćwiczenia średnie i dodatkowe, w T3–T4."
+        "title": "Co to jest upadek",
+        "body": "Robisz serię tak daleko, jak się da z dobrą techniką i kontrolą. Gdy ciężar przestaje iść czysto i nie zrobisz pełnego powtórzenia w pełnym zakresie — to jest upadek."
       },
       {
         "n": 3,
-        "title": "Środek pleców",
-        "body": "Zamiast wiosłowania sztangą w opadzie jest wiosłowanie z oparciem klatki, a face pull z gumą jest w rozgrzewce. Jeśli ból się nasila — przerwij ćwiczenie."
+        "title": "Zakres i progresja",
+        "body": "Ciężar dobierasz tak, żeby upadek wypadł w 6–10 powtórzeniach. Co tydzień cel to +1 powtórzenie na każdym ćwiczeniu. Przy 10 powtórzeniach zwiększasz ciężar i wracasz na dół zakresu."
       },
       {
         "n": 4,
-        "title": "Rozgrzewka",
-        "body": "3–4 min cardio, krótka mobilizacja, potem 2–3 serie rozgrzewkowe pierwszego ćwiczenia (ok. 40%, 60%, 80% ciężaru roboczego). Razem 7–8 minut."
+        "title": "Dni treningowe",
+        "body": "3 dni w tygodniu: Klatka, barki, triceps → Nogi → Plecy i biceps. Dzień 4 (akcesoria) jest opcjonalny."
       },
       {
         "n": 5,
-        "title": "Kolejność dni",
-        "body": "Trenuj po kolei: Góra → Dół → Full body, 3 razy w tygodniu. Dni wybierasz sam. Między treningami najlepiej 1 dzień wolnego, maksymalnie 2 treningi dzień po dniu."
+        "title": "Środek pleców",
+        "body": "Przy RDL i wiosłowaniu upadek to moment, w którym plecy przestają być neutralne. Jeśli ból środka pleców się nasila — przerwij ćwiczenie."
       },
       {
         "n": 6,
-        "title": "Godzina na trening",
-        "body": "Każdy trening to 5 ćwiczeń: 2 duże, 2 średnie i 1 dodatkowe. Przerwy mierz na zegarku: 2 min na dużych, 60–90 s na średnich, 45–60 s na dodatkowym. Razem z rozgrzewką ok. 50–60 minut."
-      },
-      {
-        "n": 7,
         "title": "Zapisuj wyniki",
-        "body": "Ciężary i powtórzenia wpisuj po każdym treningu — od tego zależy, kiedy dokładasz ciężar."
+        "body": "Po każdej serii roboczej wpisz ciężar i powtórzenia. Bez tego nie wiesz, ile masz zrobić w następnym tygodniu."
       }
     ],
     "progress": [
       {
         "wk": "T1",
-        "load": "RIR 2",
-        "note": "Dobór ciężarów i technika. Wszystkie ćwiczenia RIR 2, dodatkowe RIR 1."
+        "load": "Start",
+        "note": "Dobierz ciężar na 6–10 powtórzeń do upadku i zapisz wynik."
       },
       {
         "wk": "T2",
-        "load": "RIR 1",
-        "note": "Więcej ciężaru albo powtórzeń. Wszystko RIR 1."
+        "load": "+1 powt.",
+        "note": "Na każdym ćwiczeniu o 1 powtórzenie więcej niż w T1."
       },
       {
         "wk": "T3",
-        "load": "+1 seria",
-        "note": "+1 seria na 2 dużych ćwiczeniach. Duże i średnie RIR 1, dodatkowe RIR 0–1."
+        "load": "+1 powt.",
+        "note": "Znowu +1. Gdzie wpadło 10 — dokładasz ciężar."
       },
       {
         "wk": "T4",
-        "load": "Szczyt",
-        "note": "Najcięższy tydzień. Duże RIR 1, średnie RIR 0–1, dodatkowe do upadku."
+        "load": "+1 / +kg",
+        "note": "+1 powtórzenie albo nowy ciężar i powrót do ok. 6 powtórzeń."
       }
     ],
     "start": [
       {
-        "k": "Wyciskanie leżąc",
-        "v": "70 kg × 6–8",
-        "n": "ok. 75% maksa (~95 kg)"
+        "k": "Seria rozgrzewkowa",
+        "v": "50% ciężaru roboczego",
+        "n": "ok. 8–10 lekkich powtórzeń"
       },
       {
-        "k": "Przysiad",
-        "v": "50 kg × 6–8",
-        "n": "celowo lekko — technika, nogi bez treningu"
+        "k": "Seria robocza",
+        "v": "ciężar na 6–10 do upadku",
+        "n": "w T1 dobierasz, potem tylko +1 powtórzenie"
       },
       {
-        "k": "RDL",
-        "v": "50 kg × 8–10",
-        "n": "pilnuj neutralnych pleców"
+        "k": "Przerwa",
+        "v": "1–2 min",
+        "n": "po serii rozgrzewkowej i między ćwiczeniami"
       },
       {
-        "k": "Wyciskanie hantli nad głowę",
-        "v": "2 × 18–20 kg × 8–10",
-        "n": ""
-      },
-      {
-        "k": "Przysiad bułgarski",
-        "v": "2 × 10–14 kg × 8–10",
-        "n": "na każdą nogę"
-      },
-      {
-        "k": "Pozostałe",
-        "v": "ciężary z bloku 1",
-        "n": "jeśli już robisz więcej niż powyżej, zacznij od swoich ciężarów"
+        "k": "Neck curl",
+        "v": "2,5–5 kg",
+        "n": "zawsze zaczynaj lekko"
       }
     ],
     "recovery": [
@@ -1253,7 +1272,7 @@ window.PLAN = {
       },
       {
         "k": "Dni wolne",
-        "v": "4 w tygodniu. Spacer lub lekkie cardio są OK.",
+        "v": "3–4 w tygodniu. Spacer lub lekkie cardio są OK.",
         "icon": "◐"
       },
       {
@@ -1273,7 +1292,7 @@ window.PLAN = {
 
 <script>
 // ============================================================================
-// ROZPIS TRENINGÓW — rotacja 1 → 2 → 3 → 1… (Góra → Dół → Full body), 3× w tygodniu.
+// ROZPIS TRENINGÓW — metoda 1×4: dni 1 → 2 → 3, dzień 4 opcjonalny.
 // Aby przesunąć cały rozpis, zmień wyłącznie datę startu poniżej (YYYY-MM-DD).
 // Ręczny wybór treningu w kalendarzu zawsze ma pierwszeństwo przed rozpisem.
 // ============================================================================
@@ -1332,6 +1351,7 @@ function saveSet(date, w, ex, set, field, val){
   if (!Object.keys(wl).length) delete e.logs[w];
   putEntry(date, e);
 }
+function exWord(n){ const t=n%10, h=n%100; return n===1?'ćwiczenie':(t>=2&&t<=4&&(h<12||h>14))?'ćwiczenia':'ćwiczeń'; }
 function getDay(n){ return PLAN.days.find(d => d.n === n); }
 /* krótka etykieta treningu (Upper / Lower / FBW) — z planSubtitle, per pozycja */
 const W_SHORT = String(PLAN.client.planSubtitle).split('/').map(s => s.trim());
@@ -1531,7 +1551,7 @@ function renderPlanTiles(){
     return '<button type="button" class="choose-card plan-tile' + (open ? ' active' : '') + '" data-plan-day="' + d.n + '" aria-expanded="' + open + '">'
       + '<span class="choose-top"><span class="tag">' + esc(d.dayFull) + '</span></span>'
       + '<span class="choose-focus">' + esc(d.focus) + '</span>'
-      + '<span class="choose-meta">' + esc(d.duration) + ' · ' + d.exercises.length + ' ćwiczeń</span>'
+      + '<span class="choose-meta">' + esc(d.duration) + ' · ' + d.exercises.length + ' ' + exWord(d.exercises.length) + '</span>'
       + '</button>';
   }).join('');
 }
@@ -1695,7 +1715,7 @@ function workoutBodyHTML(date, wn){
 
   return prog
     + phaseTile('warm', 'Rozgrzewka', esc(wu.time) + ' · przygotowanie do treningu', warmupInner, { key: 'wu', done: !!doneMap.wu })
-    + phaseTile('exs', 'Ćwiczenia', day.exercises.length + ' ćwiczeń · trening główny', exInner, { auto: true, done: allExDone })
+    + phaseTile('exs', 'Ćwiczenia', day.exercises.length + ' ' + exWord(day.exercises.length) + ' · trening główny', exInner, { auto: true, done: allExDone })
     + phaseTile('', 'Wyciszenie', 'rozciąganie po treningu', cdInner, { key: 'cd', done: !!doneMap.cd });
 }
 
